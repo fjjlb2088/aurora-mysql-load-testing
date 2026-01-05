@@ -1,0 +1,6 @@
+*.class
+*.log
+*.jar
+.git-credentials
+configload.log
+*.tar.gz
